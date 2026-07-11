@@ -1,0 +1,65 @@
+Period: 2016-01-01 to 2026-07-11 (3845 days)
+Timeframes: M1, M5, M15, H1, H4, D1
+Output: D:\ohlc
+Workers: 20
+
+==================================================
+  XAUUSD M1
+==================================================
+  200/3845 days (196 OK, 4 empty) | 5d/s | ETA 752s  400/3845 days (361 OK, 39 empty) | 5d/s | ETA 699s  600/3845 days (558 OK, 42 empty) | 5d/s | ETA 656s  800/3845 days (690 OK, 110 empty) | 3d/s | ETA 895s  1000/3845 days (843 OK, 157 empty) | 3d/s | ETA 850s  1200/3845 days (987 OK, 213 empty) | 3d/s | ETA 812s  1400/3845 days (1178 OK, 222 empty) | 3d/s | ETA 770s  1600/3845 days (1329 OK, 271 empty) | 3d/s | ETA 719s  1800/3845 days (1465 OK, 335 empty) | 2d/s | ETA 841s  2000/3845 days (1633 OK, 367 empty) | 3d/s | ETA 720s  2200/3845 days (1800 OK, 400 empty) | 3d/s | ETA 614s  2400/3845 days (1995 OK, 405 empty) | 3d/s | ETA 518s  2600/3845 days (2159 OK, 441 empty) | 3d/s | ETA 431s  2800/3845 days (2357 OK, 443 empty) | 3d/s | ETA 351s  3000/3845 days (2522 OK, 478 empty) | 3d/s | ETA 276s  3200/3845 days (2719 OK, 481 empty) | 3d/s | ETA 218s  3400/3845 days (2883 OK, 517 empty) | 3d/s | ETA 147s  3600/3845 days (3078 OK, 522 empty) | 3d/s | ETA 83s  3800/3845 days (3243 OK, 557 empty) | 3d/s | ETA 15s  3845/3845 days (3256 OK, 589 empty) | 3d/s | ETA 0s
+  Merging...
+  -> XAUUSD_M1.csv: 4,841,280 candles
+
+==================================================
+  XAUUSD M5
+==================================================
+  200/3845 days (0 OK, 200 empty) | 5d/s | ETA 743s  400/3845 days (0 OK, 400 empty) | 5d/s | ETA 697s  600/3845 days (0 OK, 600 empty) | 5d/s | ETA 654s  800/3845 days (0 OK, 800 empty) | 5d/s | ETA 612s  1000/3845 days (0 OK, 1000 empty) | 5d/s | ETA 572s  1200/3845 days (0 OK, 1200 empty) | 4d/s | ETA 665s  1400/3845 days (0 OK, 1400 empty) | 1d/s | ETA 1728s  1600/3845 days (0 OK, 1600 empty) | 1d/s | ETA 1910s  1800/3845 days (0 OK, 1800 empty) | 1d/s | ETA 1592s  2000/3845 days (0 OK, 2000 empty) | 1d/s | ETA 1330s  2200/3845 days (0 OK, 2200 empty) | 1d/s | ETA 1107s  2400/3845 days (0 OK, 2400 empty) | 2d/s | ETA 916s  2600/3845 days (0 OK, 2600 empty) | 2d/s | ETA 748s  2800/3845 days (0 OK, 2800 empty) | 2d/s | ETA 598s  3000/3845 days (0 OK, 3000 empty) | 2d/s | ETA 531s  3200/3845 days (0 OK, 3200 empty) | 2d/s | ETA 388s  3400/3845 days (0 OK, 3400 empty) | 2d/s | ETA 257s  3600/3845 days (0 OK, 3600 empty) | 2d/s | ETA 137s  3800/3845 days (0 OK, 3800 empty) | 2d/s | ETA 25s  3845/3845 days (0 OK, 3845 empty) | 2d/s | ETA 0s
+  Merging...
+  -> XAUUSD_M5.csv: 0 candles
+
+==================================================
+  XAUUSD M15
+==================================================
+  200/3845 days (0 OK, 200 empty) | 1d/s | ETA 4082s  400/3845 days (0 OK, 400 empty) | 2d/s | ETA 2273s  600/3845 days (0 OK, 600 empty) | 2d/s | ETA 1644s  800/3845 days (0 OK, 800 empty) | 2d/s | ETA 1310s  1000/3845 days (0 OK, 1000 empty) | 3d/s | ETA 1092s  1200/3845 days (0 OK, 1200 empty) | 3d/s | ETA 934s  1400/3845 days (0 OK, 1400 empty) | 3d/s | ETA 810s  1600/3845 days (0 OK, 1600 empty) | 3d/s | ETA 836s  1800/3845 days (0 OK, 1800 empty) | 2d/s | ETA 829s  2000/3845 days (0 OK, 2000 empty) | 3d/s | ETA 710s  2200/3845 days (0 OK, 2200 empty) | 3d/s | ETA 606s  2400/3845 days (0 OK, 2400 empty) | 3d/s | ETA 512s  2600/3845 days (0 OK, 2600 empty) | 3d/s | ETA 426s  2800/3845 days (0 OK, 2800 empty) | 3d/s | ETA 347s  3000/3845 days (0 OK, 3000 empty) | 3d/s | ETA 281s  3200/3845 days (0 OK, 3200 empty) | 2d/s | ETA 258s  3400/3845 days (0 OK, 3400 empty) | 3d/s | ETA 173s  3600/3845 days (0 OK, 3600 empty) | 3d/s | ETA 93s  3800/3845 days (0 OK, 3800 empty) | 3d/s | ETA 17s  3845/3845 days (0 OK, 3845 empty) | 3d/s | ETA 0s
+  Merging...
+  -> XAUUSD_M15.csv: 0 candles
+
+==================================================
+  XAUUSD H1
+==================================================
+  200/3845 days (0 OK, 200 empty) | 5d/s | ETA 742s  400/3845 days (0 OK, 400 empty) | 5d/s | ETA 695s  600/3845 days (0 OK, 600 empty) | 5d/s | ETA 653s  800/3845 days (0 OK, 800 empty) | 4d/s | ETA 833s  1000/3845 days (0 OK, 1000 empty) | 4d/s | ETA 736s  1200/3845 days (0 OK, 1200 empty) | 4d/s | ETA 659s  1400/3845 days (0 OK, 1400 empty) | 4d/s | ETA 593s  1600/3845 days (0 OK, 1600 empty) | 4d/s | ETA 532s  1800/3845 days (0 OK, 1800 empty) | 4d/s | ETA 476s  2000/3845 days (0 OK, 2000 empty) | 4d/s | ETA 424s  2200/3845 days (0 OK, 2200 empty) | 4d/s | ETA 373s  2400/3845 days (0 OK, 2400 empty) | 3d/s | ETA 432s  2600/3845 days (0 OK, 2600 empty) | 3d/s | ETA 363s  2800/3845 days (0 OK, 2800 empty) | 4d/s | ETA 298s  3000/3845 days (0 OK, 3000 empty) | 4d/s | ETA 236s  3200/3845 days (0 OK, 3200 empty) | 4d/s | ETA 177s  3400/3845 days (0 OK, 3400 empty) | 4d/s | ETA 120s  3600/3845 days (0 OK, 3600 empty) | 4d/s | ETA 65s  3800/3845 days (0 OK, 3800 empty) | 4d/s | ETA 12s  3845/3845 days (0 OK, 3845 empty) | 4d/s | ETA 0s
+  Merging...
+  -> XAUUSD_H1.csv: 0 candles
+
+==================================================
+  XAUUSD H4
+==================================================
+  200/3845 days (0 OK, 200 empty) | 5d/s | ETA 744s  400/3845 days (0 OK, 400 empty) | 5d/s | ETA 696s  600/3845 days (0 OK, 600 empty) | 2d/s | ETA 1306s  800/3845 days (0 OK, 800 empty) | 3d/s | ETA 1072s  1000/3845 days (0 OK, 1000 empty) | 3d/s | ETA 916s  1200/3845 days (0 OK, 1200 empty) | 3d/s | ETA 797s  1400/3845 days (0 OK, 1400 empty) | 3d/s | ETA 701s  1600/3845 days (0 OK, 1600 empty) | 4d/s | ETA 621s  1800/3845 days (0 OK, 1800 empty) | 2d/s | ETA 823s  2000/3845 days (0 OK, 2000 empty) | 3d/s | ETA 706s  2200/3845 days (0 OK, 2200 empty) | 3d/s | ETA 602s  2400/3845 days (0 OK, 2400 empty) | 3d/s | ETA 509s  2600/3845 days (0 OK, 2600 empty) | 3d/s | ETA 424s  2800/3845 days (0 OK, 2800 empty) | 3d/s | ETA 345s  3000/3845 days (0 OK, 3000 empty) | 3d/s | ETA 272s  3200/3845 days (0 OK, 3200 empty) | 3d/s | ETA 203s  3400/3845 days (0 OK, 3400 empty) | 3d/s | ETA 165s  3600/3845 days (0 OK, 3600 empty) | 3d/s | ETA 88s  3800/3845 days (0 OK, 3800 empty) | 3d/s | ETA 16s  3845/3845 days (0 OK, 3845 empty) | 3d/s | ETA 0s
+  Merging...
+  -> XAUUSD_H4.csv: 0 candles
+
+==================================================
+  XAUUSD D1
+==================================================
+  Downloading 2016... 366 candles
+  Downloading 2017... 365 candles
+  Downloading 2018... 365 candles
+  Downloading 2019... 365 candles
+  Downloading 2020... 366 candles
+  Downloading 2021... 365 candles
+  Downloading 2022... 365 candles
+  Downloading 2023... 365 candles
+  Downloading 2024... 366 candles
+  Downloading 2025... 365 candles
+  Downloading 2026... 404
+  -> XAUUSD_D1.csv: 3,653 candles
+
+==================================================
+  DONE in 119.6 min
+  M1: 4,841,280 candles
+  M5: 0 candles
+  M15: 0 candles
+  H1: 0 candles
+  H4: 0 candles
+  D1: 3,653 candles
+==================================================
